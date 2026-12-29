@@ -114,7 +114,7 @@ export class LinkComponent {
 
     // Escape special characters in the matched tag
     function escapeTag(tag: string) {
-      return tag.replace(/([\\\/<>+\-*!(){}.^$|\[\]])/g, '\\$&'); // eslint-disable-line no-useless-escape
+      return tag.replace(/([\\\/<>+\-*!(){}.^$|\[\]])/g, '\\$&');
     }
 
     // Replace disallowed tags with an empty string
