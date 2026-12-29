@@ -79,3 +79,4 @@ scripts/rsl
 
 # Sentry Config File
 .sentryclirc
+.tarsk/tmp/
